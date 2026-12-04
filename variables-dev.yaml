@@ -3,3 +3,4 @@ login_host: db-dev.avinexpense.shop
 login_password: ExpenseApp1
 DB_HOST: db-dev.avinexpense.shop
 BACKEND_API_URL: backend.app-dev.avinexpense.shop
+nexus_url: nexus.avinexpense.shop:8081
